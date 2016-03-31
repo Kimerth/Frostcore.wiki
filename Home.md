@@ -30,7 +30,7 @@ And can you?
 	-Item descriptions and character logs will compose the bulk of the contextual story, from what is going on with this planet, to what the human empire is, to how the weapons work, and all of the contextual trivia, not directly affecting the ‘Survive. Survive. Survive.’ main story, but greatly enhancing it for the willing player.
 
 ## Team:
-Game Designer: Mihai-Codrin Robota
-Lead Programmer: Silviu Motfolea
-Graphic Artist: Viktoria Rankl
+   Game Designer: Mihai-Codrin Robota
+   Lead Programmer: Silviu Motfolea
+   Graphic Artist: Viktoria Rankl
 
